@@ -1,0 +1,8 @@
+
+Hello to World
+Mein Name ist Arshia
+Das ist die erste Versuch, um Daten druch CLI einzulesen!
+Falls Sie diese Linien sehen können, sind die Funktion erfolgreich funktioniert!
+
+
+	###	 Die Restore wurde 'am 26.02.2026 um 01:34:02 Uhr' erstellt! 	###	

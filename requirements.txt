@@ -1,0 +1,12 @@
+
+# This project uses only Python standard library.
+argparse
+os.path
+sys
+logging
+shutil
+os
+datetime
+glob
+
+# No external dependencies required.
